@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Until the Lights Come Back</title>
+<meta name="description" content="Keep your family together until the lights come back. A survival management game about one family, one apartment and seven days with no power. Coming to Steam.">
+<meta property="og:title" content="Until the Lights Come Back"><meta property="og:description" content="Keep your family together until the lights come back."><meta property="og:image" content="https://untilthelights.com/img/og.jpg"><meta property="og:url" content="https://untilthelights.com/"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://untilthelights.com/"><link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0e1016;--bg2:#161923;--ink:#ece3cf;--mute:#a59d8c;--amber:#ffb347;--line:#2a2e3a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Pixelify Sans",system-ui,sans-serif;line-height:1.08;margin:0 0 .5em;font-weight:700}
+h2{font-size:clamp(28px,4.4vw,46px)}h3{font-size:21px;color:var(--amber);font-weight:500}
+a{color:var(--amber)}img{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+nav{position:absolute;inset:0 0 auto;z-index:3}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px;font-family:"Pixelify Sans";font-size:17px;gap:16px}
+nav a{color:var(--ink);text-decoration:none;margin-left:20px}
+select.lang{background:#1c202b;color:var(--ink);border:1px solid #4a4f5e;border-radius:6px;padding:6px 8px;font:15px "Source Sans 3",sans-serif;margin-left:20px}
+.hero{position:relative;min-height:min(94vh,880px);display:grid;align-items:end;background:#0b0d14 url(img/hero.jpg) center top/cover no-repeat}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,16,22,.7),rgba(14,16,22,.1) 30%,rgba(14,16,22,.25) 55%,var(--bg) 97%)}
+.hero .wrap{position:relative;z-index:1;padding-bottom:60px;width:100%;text-align:center}
+.hero img{width:min(620px,90%);margin:0 auto 18px;filter:drop-shadow(0 6px 18px rgba(0,0,0,.7))}
+.tagline{font-family:"Pixelify Sans";font-size:clamp(22px,3vw,32px);margin:0 auto 10px;max-width:30em;text-wrap:balance}
+.what{font-size:clamp(17px,1.8vw,20px);color:#d8cfbc;margin:0 auto 26px;max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:center}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:6px;background:var(--amber);color:#1b1206;font-weight:600;text-decoration:none;font-size:17px;border:0;cursor:pointer;font-family:inherit}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid #4a4f5e}
+.soon{color:var(--mute);font-size:15px}
+section{padding:88px 0}
+.lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:48px;align-items:center}
+.lead p{font-size:19px;color:#d8cfbc;max-width:32em}
+.lead ul{padding-left:1.1em;color:#d8cfbc;margin:0}.lead li{margin:.35em 0}
+.shot{border-radius:8px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.band{background:var(--bg2);border-block:1px solid var(--line)}
+.tips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.tip{background:#1c202b;border-top:4px solid var(--amber);padding:20px 20px 16px;border-radius:6px;display:flex;flex-direction:column;gap:8px}
+.tip b{font-family:"Pixelify Sans";font-size:22px;line-height:1.15}
+.tip p{margin:0;color:#cfc6b2;font-size:16px}
+.tip small{color:var(--mute);font-size:13px}
+.tip button{align-self:flex-start;margin-top:auto;background:transparent;border:1px solid #4a4f5e;color:var(--ink);border-radius:6px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer}
+.feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:30px}
+.feats p{color:#cfc6b2;margin:0}.feats .shot{margin-bottom:16px}
+footer{padding:60px 0 70px;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px}
+footer b{color:var(--ink)}.mail{font-family:"Pixelify Sans";color:var(--ink);font-size:18px}
+.signup{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}.signup p{color:#d8cfbc;font-size:18px;max-width:30em}
+.formcard{background:#fff;border-radius:8px;padding:18px 18px 6px;box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#2a2e3a;color:var(--ink);padding:10px 16px;border-radius:6px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+@media(max-width:860px){.signup,.lead,footer .wrap{grid-template-columns:minmax(0,1fr)}.tips,.feats{grid-template-columns:minmax(0,1fr)}section{padding:64px 0}nav a.hide{display:none}}
+</style></head><body>
+<nav><div class="wrap"><span data-t="brand">Until the Lights Come Back</span><span><a class="hide" href="#game" data-t="navGame"></a><a class="hide" href="#tips" data-t="navTips"></a><a href="#contact" data-t="navContact"></a><select class="lang" id="lang" aria-label="Language"><option value="en">English</option><option value="es">Español</option></select></span></div></nav>
+
+<header class="hero"><div class="wrap">
+  <img src="img/logo.png" alt="Until the Lights Come Back: The Apartment">
+  <p class="tagline" data-t="tagline"></p>
+  <p class="what" data-t="what"></p>
+  <div class="cta"><a class="btn" href="#news" data-t="ctaNews"></a><a class="btn ghost" href="#tips" data-t="ctaTips"></a><span class="soon" data-t="soon"></span></div>
+</div></header>
+
+<section id="game"><div class="wrap lead">
+  <div><h2 data-t="epTag"></h2>
+  <p data-t="epBody"></p>
+  <ul><li data-t="epA"></li><li data-t="epB"></li><li data-t="epC"></li></ul></div>
+  <div class="shot"><img data-img="10-day2" alt="" ></div>
+</div></section>
+
+<section class="band" id="tips"><div class="wrap">
+  <h2 data-t="tipsH"></h2>
+  <p style="max-width:40em;color:#cfc6b2" data-t="tipsP"></p>
+  <div class="tips" id="tipgrid"></div>
+  <p class="soon" style="margin-top:22px" data-t="tipsNote"></p>
+</div></section>
+
+<section><div class="wrap">
+  <h2 data-t="loopH"></h2>
+  <div class="feats" id="feats"></div>
+</div></section>
+
+<section class="band" id="news"><div class="wrap signup">
+  <div><h2 data-t="newsH"></h2><p data-t="newsP"></p><p class="soon"><span data-t="newsSmall"></span> <a href="privacy.html" data-t="privacy"></a></p></div>
+  <div class="formcard"><iframe id="tally" title="Launch news sign-up" width="100%" height="160" frameborder="0" marginheight="0" marginwidth="0" loading="lazy"></iframe></div>
+</div></section>
+
+<footer id="contact"><div class="wrap">
+  <div><b>Until the Lights Come Back: The Apartment</b><br><span data-t="foot"></span><br><br>untilthelights.com<br><a href="https://www.tiktok.com/@untilthelightsgame">TikTok</a> · <a href="https://www.youtube.com/@untilthelightsgame">YouTube</a> · <a href="https://www.instagram.com/untilthelightsgame/">Instagram</a> @untilthelightsgame</div>
+  <div>
+    <p><span data-t="mailNews"></span><br><a class="mail" href="mailto:hello@untilthelights.com">hello@untilthelights.com</a></p>
+    <p><a href="privacy.html" data-t="privacy"></a></p>
+  </div>
+</div></footer>
+<div class="toast" id="toast"></div>
+
+<script>{
+const T={
+en:{brand:'Until the Lights Come Back',navGame:'The game',navTips:'Real tips',navContact:'Contact',
+tagline:'Keep your family together until the lights come back.',
+what:'A survival game about one family, one apartment and seven days with no power. No zombies. No war. Just the things that really go wrong.',
+ctaNews:'Get launch news',ctaTips:'See the real tips',soon:'Coming to Steam · PC',
+epTag:'Twelve floors. No elevator. One family.',
+epBody:'2:07 PM. Every light in the city goes out. First you get everyone home. Then you keep them there.',
+epA:'Plan each day: boil water, search the building, help the neighbors, guard the door.',
+epB:'Set rations per person, and find out who actually sticks to them.',
+epC:'Every crisis is built on real guidance from Ready.gov, the CDC and the EPA.',
+tipsH:'Things you should know before the power goes out',
+tipsP:'Every one of these is a moment in the game. Send one to someone you love.',
+tipsNote:'This is a game, not a manual. In a real emergency, follow your local officials.',
+share:'Send this tip',copied:'Copied. Paste it anywhere.',
+loopH:'Plan the day. Face the night.',
+F:[['Send everyone somewhere','Each person gets one job a day. Each one has a trait that changes how it goes.'],['Every choice costs something','A neighbor wants your water. A stranger is selling some. Sixty hand-written events, and no option is free.'],['Keep what you learn','Make the right call and it goes into your Field Guide, run after run.']],
+foot:'A survival management game for PC, in development. The Steam page is on the way.',
+mailNews:'Questions, press and creators',privacy:'Privacy policy',newsH:'Get launch news',newsP:'One email when the Steam page opens, one when the free demo is out. That\u2019s it.',newsSmall:'Unsubscribe anytime. We never sell or share your email.',
+tips:[['Your water heater is a 30 to 80 gallon tank.','Turn off its power or gas, let it cool, then open the drain valve at the bottom.','Ready.gov'],
+['Keep the fridge shut.','A closed fridge keeps food safe about 4 hours. A full freezer, about 48.','USDA / FoodSafety.gov'],
+['One gallon, per person, per day.','For drinking and basic hygiene. Kids, sick people and hot weather need more.','Ready.gov'],
+['8 drops. Plain bleach. Per gallon.','Unscented 6% bleach. Stir, wait 30 minutes. A faint chlorine smell means it worked.','EPA'],
+['A generator never comes inside.','Not the garage, not the hallway. At least 20 feet from doors and windows. Carbon monoxide has no smell.','CDC'],
+['Text, don\u2019t call.','When networks jam, short texts often get through when calls fail. They use less battery too.','Ready.gov / FEMA']]},
+es:{brand:'Until the Lights Come Back',navGame:'El juego',navTips:'Consejos reales',navContact:'Contacto',
+tagline:'Mantén unida a tu familia hasta que vuelva la luz.',
+what:'Un juego de supervivencia sobre una familia, un departamento y siete días sin luz. Sin zombis. Sin guerra. Solo lo que de verdad sale mal.',
+ctaNews:'Avísame del lanzamiento',ctaTips:'Ver los consejos',soon:'Próximamente en Steam · PC',
+epTag:'Doce pisos. Sin elevador. Una familia.',
+epBody:'2:07 PM. Se apagan todas las luces de la ciudad. Primero llevas a todos a casa. Luego los mantienes ahí.',
+epA:'Planea cada día: hierve agua, revisa el edificio, ayuda a los vecinos, cuida la puerta.',
+epB:'Reparte raciones por persona y descubre quién las respeta de verdad.',
+epC:'Cada crisis se basa en guías reales de Ready.gov, los CDC y la EPA.',
+tipsH:'Lo que deberías saber antes de que se vaya la luz',
+tipsP:'Cada uno de estos es un momento del juego. Mándale uno a alguien que quieres.',
+tipsNote:'Es un juego, no un manual. En una emergencia real, sigue a las autoridades locales.',
+share:'Enviar este consejo',copied:'Copiado. Pégalo donde quieras.',
+loopH:'Planea el día. Enfrenta la noche.',
+F:[['Manda a cada quien a algo','Cada persona tiene una tarea al día, y un rasgo que cambia cómo le va.'],['Cada decisión cuesta','Un vecino quiere tu agua. Un desconocido la vende. Sesenta eventos escritos a mano, y ninguna opción es gratis.'],['Lo que aprendes se queda','Si aciertas, va a tu manual de supervivencia, partida tras partida.']],
+foot:'Un juego de gestión y supervivencia para PC, en desarrollo. La página de Steam viene en camino.',
+mailNews:'Preguntas, prensa y creadores',privacy:'Política de privacidad',newsH:'Avísame del lanzamiento',newsP:'Un correo cuando abra la página de Steam y otro cuando salga la demo gratis. Nada más.',newsSmall:'Puedes darte de baja cuando quieras. Nunca vendemos ni compartimos tu correo.',
+tips:[['Tu calentador de agua guarda de 30 a 80 galones.','Apaga la corriente o el gas, deja que se enfríe y abre la válvula de drenaje de abajo.','Ready.gov'],
+['No abras el refrigerador.','Cerrado, mantiene la comida segura unas 4 horas. Un congelador lleno, unas 48.','USDA / FoodSafety.gov'],
+['Un galón, por persona, por día.','Para beber e higiene básica. Los niños, los enfermos y el calor necesitan más.','Ready.gov'],
+['8 gotas. Cloro simple. Por galón.','Cloro al 6% sin aroma. Revuelve y espera 30 minutos. Un leve olor a cloro significa que funcionó.','EPA'],
+['El generador nunca va adentro.','Ni en el garaje ni en el pasillo. Al menos a 20 pies (6 m) de puertas y ventanas. El monóxido de carbono no huele.','CDC'],
+['Manda mensajes, no llames.','Cuando la red se satura, los mensajes cortos suelen pasar aunque las llamadas fallen. Y gastan menos batería.','Ready.gov / FEMA']]}};
+const SHOTS=['07-event','09-night','12-guide'];
+function apply(L){
+  const D=T[L]; document.documentElement.lang=L; document.getElementById('lang').value=L;
+  document.querySelectorAll('[data-t]').forEach(e=>{e.textContent=D[e.dataset.t]});
+  document.querySelectorAll('[data-img]').forEach(e=>{e.src=`img/${L}-${e.dataset.img}.jpg`});
+  document.getElementById('tipgrid').innerHTML=D.tips.map((x,i)=>`<div class="tip"><b>${x[0]}</b><p>${x[1]}</p><small>${x[2]}</small><button data-i="${i}">${D.share}</button></div>`).join('');
+  document.getElementById('feats').innerHTML=D.F.map((f,i)=>`<div><div class="shot"><img src="img/${L}-${SHOTS[i]}.jpg" alt="" ></div><h3>${f[0]}</h3><p>${f[1]}</p></div>`).join('');
+  const f=document.getElementById('tally'),src=`https://tally.so/embed/M1O54p?hideTitle=1&alignLeft=1&dynamicHeight=1&lang=${L}&source=site`;if(f.dataset.tallySrc!==src){f.dataset.tallySrc=src;f.src=src}
+  try{localStorage.setItem('utl_lang',L)}catch(e){}
+}
+let L='en';try{L=localStorage.getItem('utl_lang')||((navigator.language||'').startsWith('es')?'es':'en')}catch(e){}
+apply(L);
+document.getElementById('lang').addEventListener('change',e=>apply(e.target.value));
+document.getElementById('tipgrid').addEventListener('click',async e=>{
+  const b=e.target.closest('button');if(!b)return;const D=T[document.documentElement.lang];const x=D.tips[+b.dataset.i];
+  const text=`${x[0]} ${x[1]} (${x[2]})\n${D.tagline} untilthelights.com`;
+  try{if(navigator.share){await navigator.share({text});return}}catch(err){return}
+  try{await navigator.clipboard.writeText(text)}catch(err){}
+  const t=document.getElementById('toast');t.textContent=D.copied;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1800);
+});
+}</script>
+<script async src="https://tally.so/widgets/embed.js"></script>
+</body></html>
