@@ -11,7 +11,7 @@
 :root{color-scheme:dark;--bg:#0e1016;--ink:#ece3cf;--mute:#a59d8c;--amber:#ffb347;--line:#2a2e3a}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif}
-a{color:var(--amber)}img{display:block;max-width:100%}
+a{color:var(--amber)}img{display:block;max-width:100%;height:auto}
 .wrap{max-width:720px;margin:0 auto;padding:28px 20px 60px}
 .top{display:flex;align-items:center;gap:10px;font-family:"Pixelify Sans";color:var(--ink);text-decoration:none;font-size:17px}
 .top img{width:32px;height:32px;border-radius:6px}
@@ -39,7 +39,7 @@ footer{margin-top:40px;color:var(--mute);font-size:15px}
 </div>
 <script>
 const q=new URLSearchParams(location.search),src=(q.get('s')||q.get('utm_source')||'direct').slice(0,30);
-const L=(navigator.language||'en').toLowerCase().startsWith('ko')?'ko':'en';
+const L=(navigator.language||'en').toLowerCase().startsWith('es')?'es':'en';
 document.getElementById('tally').src=`https://tally.so/embed/ArJMx0?hideTitle=1&alignLeft=1&dynamicHeight=1&lang=${L}&source=${encodeURIComponent(src)}`;
 </script>
 <script async src="https://tally.so/widgets/embed.js"></script>
