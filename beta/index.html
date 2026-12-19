@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beta testers wanted · Until the Lights Come Back</title>
+<meta name="description" content="Nobody knows when the power comes back. Play our family blackout survival game before anyone else. Free, plays in your browser, 20 spots.">
+<meta property="og:title" content="Beta testers wanted · Until the Lights Come Back"><meta property="og:description" content="Free beta, plays in your browser, 20 spots. Every tester gets their name in the credits."><meta property="og:image" content="https://untilthelights.com/img/og.jpg"><meta property="og:url" content="https://untilthelights.com/beta/"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0e1016;--ink:#ece3cf;--mute:#a59d8c;--amber:#ffb347;--line:#2a2e3a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif}
+a{color:var(--amber)}img{display:block;max-width:100%}
+.wrap{max-width:720px;margin:0 auto;padding:28px 20px 60px}
+.top{display:flex;align-items:center;gap:10px;font-family:"Pixelify Sans";color:var(--ink);text-decoration:none;font-size:17px}
+.top img{width:32px;height:32px;border-radius:6px}
+h1{font-family:"Pixelify Sans",system-ui,sans-serif;font-weight:700;line-height:1.08;font-size:clamp(34px,7vw,54px);margin:36px 0 14px;text-wrap:balance}
+.sub{font-size:clamp(18px,2.4vw,21px);color:#d8cfbc;margin:0 0 22px}
+.shot{border-radius:8px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.45);margin:0 0 26px}
+ul{padding-left:1.1em;color:#d8cfbc;margin:0 0 30px}li{margin:.35em 0}li b{color:var(--ink)}
+.formcard{background:#fff;border-radius:8px;padding:18px 18px 6px;box-shadow:0 20px 50px rgba(0,0,0,.45)}
+footer{margin-top:40px;color:var(--mute);font-size:15px}
+</style>
+</head><body>
+<div class="wrap">
+  <a class="top" href="/"><img src="/img/icon.png" alt="">Until the Lights Come Back</a>
+  <h1>Nobody knows when the power comes back.</h1>
+  <p class="sub">That's the game. A family, an apartment on the 12th floor, and a radio that guesses. We need 20 people to play it before anyone else.</p>
+  <div class="shot"><img src="/img/en-06-plan.jpg" alt="The family planning the day in their apartment" width="1280" height="720"></div>
+  <ul>
+    <li><b>Free.</b> Plays in your browser on a computer. No download.</li>
+    <li><b>Your own pace.</b> Play a run or two, whenever you like.</li>
+    <li><b>Five short questions after.</b> Where you got bored, where you quit, what you'd tell a friend.</li>
+    <li><b>Your name in the credits.</b> Every tester.</li>
+  </ul>
+  <div class="formcard"><iframe id="tally" title="Beta tester application" width="100%" height="900" frameborder="0" marginheight="0" marginwidth="0"></iframe></div>
+  <footer>Questions: <a href="mailto:hello@untilthelights.com">hello@untilthelights.com</a> · <a href="/privacy.html">Privacy</a></footer>
+</div>
+<script>
+const q=new URLSearchParams(location.search),src=(q.get('s')||q.get('utm_source')||'direct').slice(0,30);
+const L=(navigator.language||'en').toLowerCase().startsWith('ko')?'ko':'en';
+document.getElementById('tally').src=`https://tally.so/embed/ArJMx0?hideTitle=1&alignLeft=1&dynamicHeight=1&lang=${L}&source=${encodeURIComponent(src)}`;
+</script>
+<script async src="https://tally.so/widgets/embed.js"></script>
+</body></html>
